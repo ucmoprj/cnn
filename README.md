@@ -8,6 +8,7 @@ One satellite road image runs through the course: CNN → U-Net road mask → sk
 | `notebooks/ch3_step1_tensors.ipynb` | Ch3 Step 1 · Images as Tensors | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ucmoprj/cnn/blob/main/notebooks/ch3_step1_tensors.ipynb) |
 | `notebooks/ch3_step2_dataloader.ipynb` | Ch3 Step 2 · Dataset and DataLoader | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ucmoprj/cnn/blob/main/notebooks/ch3_step2_dataloader.ipynb) |
 | `notebooks/ch3_step3_classifier.ipynb` | Ch3 Step 3 · A Small Road Classifier (GPU) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ucmoprj/cnn/blob/main/notebooks/ch3_step3_classifier.ipynb) |
+| `notebooks/ch3_step4_filters.ipynb` | Ch3 Step 4 · What the Filters Learned | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ucmoprj/cnn/blob/main/notebooks/ch3_step4_filters.ipynb) |
 
 Each notebook runs top to bottom with **Runtime → Run all**. Steps that train a network say when to switch to a GPU runtime.
 
