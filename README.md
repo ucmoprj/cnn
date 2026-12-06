@@ -8,3 +8,13 @@ One satellite road image runs through the course: CNN → U-Net road mask → sk
 | `notebooks/ch3_step1_tensors.ipynb` | Ch3 Step 1 · Images as Tensors | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ucmoprj/cnn/blob/main/notebooks/ch3_step1_tensors.ipynb) |
 
 Each notebook runs top to bottom with **Runtime → Run all**. Steps that train a network say when to switch to a GPU runtime.
+
+## Data
+
+The notebooks download **roads-200** (50 MB): 1,724 tiles of 256 × 256 px with road masks, cut from 200 Las Vegas images of
+[SpaceNet 3 (roads)](https://registry.opendata.aws/spacenet), plus `patches.csv` with balanced 32 × 32 patch centers.
+
+- Source license: SpaceNet is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). SpaceNet was accessed in December 2026 from https://registry.opendata.aws/spacenet.
+- This derived dataset is shared under the same license. Changes: 16-bit to 8-bit stretch, resized to half, road masks drawn from the GeoJSON center lines (width by lane count), cut into tiles.
+- Rebuild it yourself: `python tools/build_dataset.py --images 200 --out data/roads-200` (needs rasterio, shapely, pillow, numpy; downloads about 2 GB of source images over public HTTPS, no AWS account).
+- `tools/probe_patch_classifier.py` is the quick check used to size the dataset: a small CNN reaches about 87–90 % on held-out images.
